@@ -271,6 +271,11 @@ For rpm-based distributions (Fedora, Red Hat, etc), try this:
 sudo yum groupinstall "Development Tools"
 ```
 
+For SUSE-based distributions (SLES, openSUSE, etc), try this:
+```
+sudo zypper install -t pattern devel_basis
+```
+
 For Alpine Linux, aside from basic tooling, install the GNU versions of some
 programs:
 
@@ -479,6 +484,8 @@ rather than bundling the JDK's own copy.
     libfreetype6-dev`.
   * To install on an rpm-based Linux, try running `sudo yum install
     freetype-devel`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
+    freetype2-devel`.
   * To install on Alpine Linux, try running `sudo apk add freetype-dev`.
   * To install on macOS, try running `brew install freetype`.
   * To install on Solaris, try running `pkg install system/library/freetype-2`.
@@ -496,6 +503,8 @@ your operating system.
     libcups2-dev`.
   * To install on an rpm-based Linux, try running `sudo yum install
     cups-devel`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
+    cups-devel`.
   * To install on Alpine Linux, try running `sudo apk add cups-dev`.
   * To install on Solaris, try running `pkg install print/cups`.
 
@@ -511,6 +520,8 @@ Linux and Solaris.
     libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev`.
   * To install on an rpm-based Linux, try running `sudo yum install
     libXtst-devel libXt-devel libXrender-devel libXi-devel`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
+    libXtst-devel libXt-devel libXrender-devel libXrandr-devel libXi-devel`.
   * To install on Alpine Linux, try running `sudo apk add libx11-dev
     libxext-dev libxrender-dev libxrandr-dev libxtst-dev libxt-dev`.
   * To install on Solaris, try running `pkg install x11/header/x11-protocols
@@ -531,6 +542,8 @@ required on Linux. At least version 0.9.1 of ALSA is required.
     libasound2-dev`.
   * To install on an rpm-based Linux, try running `sudo yum install
     alsa-lib-devel`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
+    alsa-devel`.
   * To install on Alpine Linux, try running `sudo apk add alsa-lib-dev`.
 
 Use `--with-alsa=<path>` if `configure` does not properly locate your ALSA
@@ -545,6 +558,8 @@ Hotspot.
   * To install on an apt-based Linux, try running `sudo apt-get install
     libffi-dev`.
   * To install on an rpm-based Linux, try running `sudo yum install
+    libffi-devel`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
     libffi-devel`.
   * To install on Alpine Linux, try running `sudo apk add libffi-dev`.
 
@@ -561,6 +576,8 @@ platforms. At least version 2.69 is required.
   * To install on an apt-based Linux, try running `sudo apt-get install
     autoconf`.
   * To install on an rpm-based Linux, try running `sudo yum install
+    autoconf`.
+  * To install on SLES and openSUSE, try running `sudo zypper install
     autoconf`.
   * To install on Alpine Linux, try running `sudo apk add autoconf`.
   * To install on macOS, try running `brew install autoconf`.
